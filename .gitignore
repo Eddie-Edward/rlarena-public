@@ -1,0 +1,62 @@
+# ---------------------------------------------------------------------------
+# RLArena .gitignore
+# Keep secrets, local data, and large training artifacts out of version control.
+# ---------------------------------------------------------------------------
+
+# Environment files (NEVER commit real secrets) -----------------------------
+.env
+.env.*
+!.env.example
+
+# Python --------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Node / frontend -----------------------------------------------------------
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Editors -------------------------------------------------------------------
+.idea/
+.vscode/settings.json
+*.swp
+.DS_Store
+
+# Local-only personal notes (never committed) -------------------------------
+private-notes/
+
+# RL training artifacts (large / regenerated) -------------------------------
+backend/artifacts/
+backend/data/
+backend/checkpoints/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Local databases -----------------------------------------------------------
+*.sqlite
+*.sqlite3
+*.db
+
+# Service data volumes ------------------------------------------------------
+postgres_data/
+redis_data/
+
+# Logs ----------------------------------------------------------------------
+logs/
+*.log

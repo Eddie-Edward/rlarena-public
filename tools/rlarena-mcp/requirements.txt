@@ -1,0 +1,2 @@
+# Optional MCP helper dependency. Not required to run RLArena.
+mcp>=1.2
